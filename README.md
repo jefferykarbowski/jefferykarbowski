@@ -23,7 +23,7 @@ Analytics       → PostHog · Statsig · Google Analytics · A/B Testing
 
 🧠 **Solace Lifesciences** — Full-stack web platform for [NuCalm](https://nucalm.com), a clinically-proven neuroscience wellness technology trusted by the US Military, FBI, and professional athletes. Built with Astro.js, React, Cloudflare Workers, and Firebase.
 
-🌲 **TrailBlaze Creative** — My web development agency focused on mission-driven organizations. Clients include the [Eradicate Hate Global Summit](https://eradicatehate.org) and the University of Pittsburgh.
+🌲 **TrailBlaze Creative** — Lead developer for a web agency focused on mission-driven organizations. Clients include the [Eradicate Hate Global Summit](https://eradicatehate.org) and the University of Pittsburgh.
 
 🤖 **AI-Augmented Development** — Pioneering workflows that use autonomous coding agents and AI tools to multiply development output. Building the future of how software gets made.
 
